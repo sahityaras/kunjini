@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta content="20251115114706" name="dtb:uid"/>
+    <meta content="0" name="dtb:depth"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>कुञ्जिनी</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="chapter_0">
+      <navLabel>
+        <text>आवरण पृष्ठ</text>
+      </navLabel>
+      <content src="text/coverpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_1">
+      <navLabel>
+        <text>शीर्षक पृष्ठ</text>
+      </navLabel>
+      <content src="text/titlepage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_2">
+      <navLabel>
+        <text>प्रतिलिपि अधिकार पृष्ठ</text>
+      </navLabel>
+      <content src="text/copyrightpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_3">
+      <navLabel>
+        <text>विषयसूची</text>
+      </navLabel>
+      <content src="text/tocpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_4">
+      <navLabel>
+        <text>घाँस काटेर घर फर्कंदा गोरे राहुतले गीत गाएको</text>
+      </navLabel>
+      <content src="text/ghas-katera-ghar-farkada.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_5">
+      <navLabel>
+        <text>गोरेले कुञ्जिनीलाई पर्खेर बस्ता मनमनै गीत गाएको</text>
+      </navLabel>
+      <content src="text/gorele-kunjinilai-parkhera-basta.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_6">
+      <navLabel>
+        <text>गोरे र कुञ्जिनीको संवाद</text>
+      </navLabel>
+      <content src="text/gore-ra-kunjiniko-sambad.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_7">
+      <navLabel>
+        <text>कुञ्जिनीले प्रेम-प्रकट गरिन् भनेर गोरेको हर्षोद्गार</text>
+      </navLabel>
+      <content src="text/kunjinile-prem-prakat-garin-bhanera.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_8">
+      <navLabel>
+        <text>गोरेले कुञ्जिनीलाई माग्न आँउदा बाबु ठालूसिङ् रिसाउँछ</text>
+      </navLabel>
+      <content src="text/gorele-kunjinilai-magna-auda.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_9">
+      <navLabel>
+        <text>कुञ्जिनी कोल्पूपारि मावलबाट नआइपुग्दा बाबुको मनमा चिन्ता उठ्दछ</text>
+      </navLabel>
+      <content src="text/kunjini-kolpupar-mawalbata-naauda.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_10">
+      <navLabel>
+        <text>कोल्पूतीर बसेर गोरे कुञ्जिनीको प्रतीक्षा गर्दछ</text>
+      </navLabel>
+      <content src="text/kolputira-basera-gore-kunjiniko.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_11">
+      <navLabel>
+        <text>कुञ्जिनीको बाबु गोरेलाई कुञ्जिनी दिन मन्जुर गर्दछ</text>
+      </navLabel>
+      <content src="text/kunjiniko-babu-gorelai-kunjini.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_12">
+      <navLabel>
+        <text>कुञ्जिनीसँग बिहा हुने आशाले गोरे आनन्द प्रकट गर्दछ</text>
+      </navLabel>
+      <content src="text/kunjinisanga-biha-hune-aashale.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_13">
+      <navLabel>
+        <text>कुञ्जिनी पनि खुशी बनेर सानीमा सिन्धुसँग आनन्द प्रकट गर्दछिन्</text>
+      </navLabel>
+      <content src="text/kunjini-pani-khushi-banera.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_14">
+      <navLabel>
+        <text>तर त्यसै बेला जर्मनको लडाइँमा गोरेलाई जानुपर्दछ</text>
+      </navLabel>
+      <content src="text/tara-tyasai-bela-germanko.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_15">
+      <navLabel>
+        <text>गोरे कुञ्जिनीलाई लडाइँ जाने बेलामा सम्झाउँछ</text>
+      </navLabel>
+      <content src="text/gore-kunjinilai-ladai-jane.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_16">
+      <navLabel>
+        <text>गोरे गएपछि कुञ्जिनीको विरह</text>
+      </navLabel>
+      <content src="text/gore-gayepachi-kunjiniko-biraha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_17">
+      <navLabel>
+        <text>पल्टन चन्द्रगिरीमा पुग्छन्</text>
+      </navLabel>
+      <content src="text/paltan-chandragirima-pugchan.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_18">
+      <navLabel>
+        <text>गोरे हिन्दूस्तान गयो, अब फर्कदैन भन्ने डरले कुञ्जिनीको बाबुले छोरीलाई ऊसँग बिहा नगर भन्दछ</text>
+      </navLabel>
+      <content src="text/gore-hindustan-gayo-aba.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_19">
+      <navLabel>
+        <text>कुञ्जिनी भने बाबुको वचनले हृदय विदीर्ण भएर विष खाएर मरूँ झैँ गर्छिन्</text>
+      </navLabel>
+      <content src="text/kunjini-bhane-babuko-bachanle.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_20">
+      <navLabel>
+        <text>कुञ्जिनीको दयनीय दशा देखेर सानीमा सिन्धु गजुरी पिँडामा बिहा छिन्न गएका बाबुचाहिँलाई बताउन हिँड्छिन्</text>
+      </navLabel>
+      <content src="text/kunjiniko-dayaniya-dasha-dekhera.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_21">
+      <navLabel>
+        <text>कुञ्जिनीको बिहा लख्खन लेप्टेनको छोरो सेतेसँग छिन्ने काम बहादुर खड्काको घरमा हुन्छ</text>
+      </navLabel>
+      <content src="text/kunjiniko-biha-lakkhan-leptenko.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_22">
+      <navLabel>
+        <text>विवाह हुने कुरा बुझेर कुञ्जिनीको कलेजा छियाछिया हुन्छ</text>
+      </navLabel>
+      <content src="text/biwaha-hune-kura-bujhera.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_23">
+      <navLabel>
+        <text>बजिरिस्तानमा पठानसँग गोर्खालीको जम्काभेट हुन्छ र गोरे घाइते हुन्छ</text>
+      </navLabel>
+      <content src="text/bajiristan-pathansanga-gorkhaliko-jamkabhet.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_24">
+      <navLabel>
+        <text>बजिरिस्तानमा अस्पतालमा गोरे र मानवीर गुरुङ दुई घाइते साथी नेपाल सम्झन्छन्, गोरे कुञ्जिनीलाई सम्झेर भन्छन्</text>
+      </navLabel>
+      <content src="text/bajiristanma-aspatalma-gore.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_25">
+      <navLabel>
+        <text>बिहाको दिनको घटना (क)</text>
+      </navLabel>
+      <content src="text/biwahako-dinko-dhatana-ka.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_26">
+      <navLabel>
+        <text>बिहाको दिनको घटना (ख)</text>
+      </navLabel>
+      <content src="text/biwahako-dinko-dhatana-kha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_27">
+      <navLabel>
+        <text>बिहाको दिनको घटना (ग)</text>
+      </navLabel>
+      <content src="text/biwahako-dinko-dhatana-ga.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_28">
+      <navLabel>
+        <text>बिहाको दिनको घटना (घ)</text>
+      </navLabel>
+      <content src="text/biwahako-dinko-dhatana-gha.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>

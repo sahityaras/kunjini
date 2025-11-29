@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <meta property="dcterms:modified">2025-11-15T11:47:06Z</meta>
+    <meta name="generator" content="Ebook-lib 0.19.0"/>
+    <dc:identifier id="id">20251115114706</dc:identifier>
+    <dc:title>कुञ्जिनी</dc:title>
+    <dc:language>ne</dc:language>
+    <dc:creator id="creator">लक्ष्मीप्रसाद देवकोटा</dc:creator>
+    <dc:date>2025-11-15T11:47:06Z</dc:date>
+    <dc:publisher>Sahityaras</dc:publisher>
+    <meta name="source_publisher" content="साझा प्रकाशन"></meta>
+    <meta name="source_edition" content="नवौँ"></meta>
+    <meta name="source_year" content="२०७७"></meta>
+    <meta name="source_isbn" content="978-9937-32-279-2"></meta>
+    <meta name="book_about" content="कुञ्जिनी' महाकवि देवकोटाको एक महत्त्वपूर्ण खण्डकाव्य हो, जसले प्रकृति, प्रेम, नारी स्वतन्त्रता र सामाजिक यथार्थलाई एकसाथ काव्यिक रूप दिएको छ। यसमा गोरे (एक सामान्य, गरिब पात्र) र कुञ्जिनी (सम्पन्न परिवारकी छोरी) बीचको निश्छल, आत्मिक प्रेमको कथा र त्यस प्रेममाथि तत्कालीन सामन्तवादी सामाजिक संरचना र धनसम्पत्तिको प्रभावलाई चित्रण गरिएको छ।&#10;देवकोटाले यस काव्यमा प्रकृतिको भव्य र विविध रूपलाई अत्यन्तै सुन्दर ढङ्गले प्रस्तुत गरेका छन्। वन, पाखा, पहाड, हिमाल, नदी, वसन्त, वर्षा, र जुनेली रात जस्ता प्राकृतिक परिवेशको वर्णनमार्फत मानव मनका हर्ष, विस्मात, र मनोभावहरूलाई व्यक्त गरिएको छ। यसमा स्वच्छन्दतावादी धाराको सशक्त अभिव्यक्ति पाइन्छ, जसले प्रकृति र मानव जीवनको तादात्म्य स्थापित गर्दछ। काव्यले सामन्ती ठालु सिंह र गरिब गोरेका माध्यमबाट उच्चवर्ग र निम्नवर्गका बीचमा हुने द्वन्द्व र सामाजिक शोषणलाई पनि देखाउँछ। यस अर्थमा यसमा प्रगतिवादी चेतना पनि अभिव्यक्त भएको मानिन्छ।&#10;'कुञ्जिनी' को प्रेम आत्मिक सुख, आत्मिक प्रेम र नारी स्वतन्त्रताको पक्षमा उभिन्छ। भौतिक धनभन्दा आत्मिक प्रेम ठूलो हुन्छ भन्ने सन्देश यसले दिएको छ। दुःखान्त अन्त्य भएको यो काव्य करुण रसका साथै शृङ्गार, वीर, र शान्त रसले पनि भरिएको छ।"></meta>
+    <meta name="book_genre" content="खण्डकाव्य"></meta>
+    <meta name="book_slug" content="kunjini"></meta>
+    <meta name="cover" content="cover-img"></meta>
+  </metadata>
+  <manifest>
+    <item href="styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
+    <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+    <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
+    <item href="fonts/BhotoSerifDevanagari-VF.ttf" id="static_1" media-type="application/font-sfnt"/>
+    <item href="text/titlepage.xhtml" id="chapter_1" media-type="application/xhtml+xml"/>
+    <item href="images/saras_logo.png" id="static_2" media-type="image/png"/>
+    <item href="text/copyrightpage.xhtml" id="chapter_2" media-type="application/xhtml+xml"/>
+    <item href="text/tocpage.xhtml" id="chapter_3" media-type="application/xhtml+xml"/>
+    <item href="text/ghas-katera-ghar-farkada.xhtml" id="chapter_4" media-type="application/xhtml+xml"/>
+    <item href="text/gorele-kunjinilai-parkhera-basta.xhtml" id="chapter_5" media-type="application/xhtml+xml"/>
+    <item href="text/gore-ra-kunjiniko-sambad.xhtml" id="chapter_6" media-type="application/xhtml+xml"/>
+    <item href="text/kunjinile-prem-prakat-garin-bhanera.xhtml" id="chapter_7" media-type="application/xhtml+xml"/>
+    <item href="text/gorele-kunjinilai-magna-auda.xhtml" id="chapter_8" media-type="application/xhtml+xml"/>
+    <item href="text/kunjini-kolpupar-mawalbata-naauda.xhtml" id="chapter_9" media-type="application/xhtml+xml"/>
+    <item href="text/kolputira-basera-gore-kunjiniko.xhtml" id="chapter_10" media-type="application/xhtml+xml"/>
+    <item href="text/kunjiniko-babu-gorelai-kunjini.xhtml" id="chapter_11" media-type="application/xhtml+xml"/>
+    <item href="text/kunjinisanga-biha-hune-aashale.xhtml" id="chapter_12" media-type="application/xhtml+xml"/>
+    <item href="text/kunjini-pani-khushi-banera.xhtml" id="chapter_13" media-type="application/xhtml+xml"/>
+    <item href="text/tara-tyasai-bela-germanko.xhtml" id="chapter_14" media-type="application/xhtml+xml"/>
+    <item href="text/gore-kunjinilai-ladai-jane.xhtml" id="chapter_15" media-type="application/xhtml+xml"/>
+    <item href="text/gore-gayepachi-kunjiniko-biraha.xhtml" id="chapter_16" media-type="application/xhtml+xml"/>
+    <item href="text/paltan-chandragirima-pugchan.xhtml" id="chapter_17" media-type="application/xhtml+xml"/>
+    <item href="text/gore-hindustan-gayo-aba.xhtml" id="chapter_18" media-type="application/xhtml+xml"/>
+    <item href="text/kunjini-bhane-babuko-bachanle.xhtml" id="chapter_19" media-type="application/xhtml+xml"/>
+    <item href="text/kunjiniko-dayaniya-dasha-dekhera.xhtml" id="chapter_20" media-type="application/xhtml+xml"/>
+    <item href="text/kunjiniko-biha-lakkhan-leptenko.xhtml" id="chapter_21" media-type="application/xhtml+xml"/>
+    <item href="text/biwaha-hune-kura-bujhera.xhtml" id="chapter_22" media-type="application/xhtml+xml"/>
+    <item href="text/bajiristan-pathansanga-gorkhaliko-jamkabhet.xhtml" id="chapter_23" media-type="application/xhtml+xml"/>
+    <item href="text/bajiristanma-aspatalma-gore.xhtml" id="chapter_24" media-type="application/xhtml+xml"/>
+    <item href="text/biwahako-dinko-dhatana-ka.xhtml" id="chapter_25" media-type="application/xhtml+xml"/>
+    <item href="text/biwahako-dinko-dhatana-kha.xhtml" id="chapter_26" media-type="application/xhtml+xml"/>
+    <item href="text/biwahako-dinko-dhatana-ga.xhtml" id="chapter_27" media-type="application/xhtml+xml"/>
+    <item href="text/biwahako-dinko-dhatana-gha.xhtml" id="chapter_28" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter_0"/>
+    <itemref idref="chapter_1"/>
+    <itemref idref="chapter_2"/>
+    <itemref idref="chapter_3"/>
+    <itemref idref="chapter_4"/>
+    <itemref idref="chapter_5"/>
+    <itemref idref="chapter_6"/>
+    <itemref idref="chapter_7"/>
+    <itemref idref="chapter_8"/>
+    <itemref idref="chapter_9"/>
+    <itemref idref="chapter_10"/>
+    <itemref idref="chapter_11"/>
+    <itemref idref="chapter_12"/>
+    <itemref idref="chapter_13"/>
+    <itemref idref="chapter_14"/>
+    <itemref idref="chapter_15"/>
+    <itemref idref="chapter_16"/>
+    <itemref idref="chapter_17"/>
+    <itemref idref="chapter_18"/>
+    <itemref idref="chapter_19"/>
+    <itemref idref="chapter_20"/>
+    <itemref idref="chapter_21"/>
+    <itemref idref="chapter_22"/>
+    <itemref idref="chapter_23"/>
+    <itemref idref="chapter_24"/>
+    <itemref idref="chapter_25"/>
+    <itemref idref="chapter_26"/>
+    <itemref idref="chapter_27"/>
+    <itemref idref="chapter_28"/>
+  </spine>
+</package>
